@@ -1,4 +1,10 @@
-const MANIFEST_URL = "/data/manifest.json";
+// Menambahkan BASE_URL ke path mutlak seperti "/data/..." (aman di dev dan di GitHub Pages)
+const withBase = (p) =>
+  typeof p === "string" && p.startsWith("/")
+    ? import.meta.env.BASE_URL + p.slice(1)
+    : p;
+
+const MANIFEST_URL = withBase("/data/manifest.json");
 
 export const GEOMETRY_LABEL = {
   polygon: "Poligon",
@@ -61,8 +67,8 @@ function run(entry) {
     getWorker().postMessage({
       seq,
       kind: entry.kind,
-      url: entry.kind === "geojson" ? entry.url : entry.shp,
-      dbf: entry.dbf ?? null,
+      url: entry.kind === "geojson" ? withBase(entry.url) : withBase(entry.shp),
+      dbf: entry.dbf ? withBase(entry.dbf) : null,
       wkt: entry.wkt ?? null,
       encoding: entry.encoding ?? null,
       bbox: entry.bbox ?? null,

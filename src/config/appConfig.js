@@ -13,9 +13,9 @@ export const STUDY_AREA = "Pulau Rote dan sekitarnya";
 /* ---------- 2. Sumber data inti ----------
    Ganti dengan endpoint API/PostGIS bila data sudah datang dari backend. */
 export const DATA_FILES = {
-  wells: "/data/wells.geojson",
-  blocks: "/data/block.geojson",
-  sites: "/data/sites.geojson",
+wells: `${import.meta.env.BASE_URL}data/wells.geojson`,
+blocks: `${import.meta.env.BASE_URL}data/block.geojson`,
+sites: `${import.meta.env.BASE_URL}data/sites.geojson`,
 };
 
 /* ---------- 3. Layer peta bawaan (nyala/mati saat pertama dibuka) ---------- */
