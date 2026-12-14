@@ -1,0 +1,304 @@
+/* Legenda Pendidikan (bagian atas legenda kiri) */
+.el {
+  padding: 12px 14px 14px;
+  font-size: 12px;
+}
+.el-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.el-head strong {
+  display: block;
+  font-size: 13px;
+}
+.el-head span {
+  display: block;
+  margin-top: 1px;
+  color: var(--ink-mute);
+}
+.el-tools {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+.el-pill {
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: none;
+  color: var(--ink-mute);
+  font-size: 11px;
+  cursor: pointer;
+}
+.el-pill.on {
+  border-color: rgba(224, 164, 88, 0.55);
+  background: rgba(224, 164, 88, 0.12);
+  color: var(--ink);
+}
+.el-fold {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: none;
+  cursor: pointer;
+}
+.el-fold i {
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid var(--ink-dim);
+  border-bottom: 1.5px solid var(--ink-dim);
+}
+.el-fold i.down {
+  transform: rotate(45deg) translateY(-2px);
+}
+.el-fold i.up {
+  transform: rotate(-135deg) translateY(-2px);
+}
+.el-seg {
+  display: flex;
+  margin-bottom: 6px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.el-seg button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 5px 4px;
+  border: 0;
+  background: none;
+  color: var(--ink-dim);
+  font-size: 11.5px;
+  cursor: pointer;
+}
+.el-seg button + button {
+  border-left: 1px solid var(--line);
+}
+.el-seg button:hover {
+  color: var(--ink);
+  background: rgba(231, 237, 233, 0.05);
+}
+.el-seg button.on {
+  background: rgba(224, 164, 88, 0.18);
+  color: var(--ink);
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+.el-seg i {
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+}
+.el-classes {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.el-classes button {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr) 38px 16px;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 4px 6px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--ink);
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+.el-classes button:hover,
+.el-classes button.on {
+  background: rgba(224, 164, 88, 0.12);
+}
+.el-classes button.on {
+  box-shadow: inset 2px 0 var(--accent);
+}
+.el-classes i {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+}
+.el-classes span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.el-classes u {
+  display: block;
+  height: 5px;
+  border-radius: 3px;
+  background: rgba(231, 237, 233, 0.07);
+  text-decoration: none;
+}
+.el-classes u b {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  opacity: 0.85;
+}
+.el-classes em {
+  color: var(--ink-dim);
+  font-size: 11px;
+  font-style: normal;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.el-cap {
+  margin: 6px 0 0;
+  color: var(--ink-mute);
+  line-height: 1.45;
+  font-size: 11px;
+}
+.el-focus {
+  margin: 6px 0 0;
+  padding: 6px 8px;
+  border: 1px dashed rgba(224, 164, 88, 0.45);
+  border-radius: 6px;
+  color: var(--ink-dim);
+  line-height: 1.45;
+}
+.el-focus b {
+  color: var(--accent);
+}
+.el h5 {
+  margin: 12px 0 5px;
+  color: var(--ink-mute);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.el-ext div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.el-ext button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: none;
+  color: var(--ink);
+  font-size: 11px;
+  cursor: pointer;
+}
+.el-ext button:hover {
+  border-color: rgba(224, 164, 88, 0.6);
+  background: rgba(224, 164, 88, 0.1);
+}
+.el-ext b {
+  color: var(--accent);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.el-size {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+.el-size div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+.el-size span {
+  display: block;
+  border: 1.5px solid var(--ink-dim);
+  border-radius: 50%;
+  background: rgba(231, 237, 233, 0.05);
+}
+.el-size small,
+.el-size p {
+  margin: 0;
+  color: var(--ink-mute);
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+.el-stack {
+  display: flex;
+  height: 7px;
+  gap: 2px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+.el-stack span {
+  min-width: 3px;
+}
+.el-comp {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--ink-dim);
+  font-size: 11px;
+}
+.el-comp i {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 4px;
+  border-radius: 2px;
+}
+.el-sum {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  margin: 12px 0 0;
+}
+.el-sum div {
+  padding: 6px 7px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel2);
+}
+.el-sum dt {
+  color: var(--ink-mute);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.el-sum dd {
+  margin: 1px 0 0;
+  font-family: var(--display, inherit);
+  font-size: 14px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.el-nodata {
+  margin: 8px 0 0;
+  color: var(--ink-mute);
+  line-height: 1.4;
+}
+.el-nodata span {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 6px;
+  border: 1.5px dashed var(--ink-mute);
+  border-radius: 50%;
+  vertical-align: -1px;
+}
+.el button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

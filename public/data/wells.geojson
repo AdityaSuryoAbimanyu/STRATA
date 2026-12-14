@@ -1,0 +1,157 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-01", "name": "Sumur Pasak-01", "status": "active",
+        "depth": 2150, "spudDate": "2023-03-12",
+        "tops": [["Talang Akar", 1200], ["Baturaja", 1780], ["Gumai", 2050]],
+        "log": [0.3,0.4,0.25,0.5,0.35,0.6,0.4,0.3,0.55,0.45,0.3,0.5,0.65,0.4,0.3,0.5,0.35,0.25,0.4,0.3]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.070, -10.715] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-02", "name": "Sumur Pasak-02", "status": "active",
+        "depth": 1980, "spudDate": "2023-07-02",
+        "tops": [["Talang Akar", 1100], ["Baturaja", 1650]],
+        "log": [0.5,0.3,0.45,0.6,0.3,0.4,0.55,0.35,0.5,0.3,0.45,0.6,0.35,0.5,0.3,0.4,0.55,0.3,0.45,0.5]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.078, -10.722] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-03", "name": "Sumur Pasak-03", "status": "active",
+        "depth": 2240, "spudDate": "2025-02-14",
+        "tops": [["Talang Akar", 1240], ["Baturaja", 1860], ["Gumai", 2150]],
+        "log": [0.4,0.25,0.5,0.3,0.55,0.35,0.6,0.3,0.45,0.55,0.3,0.5,0.4,0.3,0.55,0.35,0.45,0.3,0.5,0.4]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.086, -10.731] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-04", "name": "Sumur Pasak-04", "status": "active",
+        "depth": 2300, "spudDate": "2024-01-05",
+        "tops": [["Talang Akar", 1250], ["Baturaja", 1820], ["Gumai", 2180]],
+        "log": [0.25,0.4,0.3,0.55,0.35,0.5,0.3,0.45,0.6,0.35,0.3,0.5,0.4,0.3,0.55,0.35,0.4,0.25,0.45,0.3]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.068, -10.727] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-05", "name": "Sumur Pasak-05", "status": "dry",
+        "depth": 1540, "spudDate": "2024-04-22",
+        "tops": [["Talang Akar", 980]],
+        "log": [0.55,0.6,0.5,0.58,0.55,0.6,0.5,0.55,0.6,0.55,0.5,0.6,0.58,0.5,0.55,0.6,0.55,0.5,0.6,0.55]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.086, -10.708] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-06", "name": "Sumur Pasak-06", "status": "active",
+        "depth": 2050, "spudDate": "2024-08-11",
+        "tops": [["Talang Akar", 1180], ["Baturaja", 1700]],
+        "log": [0.3,0.45,0.35,0.5,0.3,0.55,0.4,0.3,0.5,0.35,0.45,0.3,0.55,0.4,0.3,0.5,0.35,0.4,0.3,0.45]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.074, -10.733] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-07", "name": "Sumur Pasak-07", "status": "active",
+        "depth": 1890, "spudDate": "2024-11-03",
+        "tops": [["Talang Akar", 1050], ["Baturaja", 1620]],
+        "log": [0.35,0.5,0.3,0.45,0.6,0.35,0.3,0.5,0.4,0.3,0.55,0.35,0.45,0.3,0.5,0.4,0.3,0.45,0.35,0.5]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.061, -10.710] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-08", "name": "Sumur Pasak-08", "status": "dry",
+        "depth": 1420, "spudDate": "2024-12-19",
+        "tops": [["Talang Akar", 890]],
+        "log": [0.6,0.55,0.62,0.58,0.6,0.55,0.6,0.58,0.55,0.6,0.62,0.55,0.58,0.6,0.55,0.6,0.58,0.55,0.6,0.58]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.095, -10.725] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-09", "name": "Sumur Pasak-09", "status": "active",
+        "depth": 2410, "spudDate": "2025-01-27",
+        "tops": [["Talang Akar", 1310], ["Baturaja", 1900], ["Gumai", 2260]],
+        "log": [0.3,0.45,0.35,0.55,0.3,0.5,0.4,0.3,0.55,0.35,0.45,0.3,0.5,0.4,0.3,0.55,0.35,0.4,0.3,0.45]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.083, -10.739] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-10", "name": "Sumur Pasak-10", "status": "active",
+        "depth": 2010, "spudDate": "2025-03-08",
+        "tops": [["Talang Akar", 1150], ["Baturaja", 1710]],
+        "log": [0.4,0.3,0.5,0.35,0.55,0.3,0.45,0.4,0.3,0.5,0.35,0.55,0.3,0.45,0.4,0.3,0.5,0.35,0.4,0.45]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.056, -10.723] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-11", "name": "Sumur Pasak-11", "status": "dry",
+        "depth": 1610, "spudDate": "2025-04-16",
+        "tops": [["Talang Akar", 1020]],
+        "log": [0.58,0.6,0.55,0.62,0.58,0.6,0.55,0.58,0.6,0.62,0.55,0.58,0.6,0.55,0.6,0.58,0.62,0.55,0.6,0.58]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.100, -10.712] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-12", "name": "Sumur Pasak-12", "status": "active",
+        "depth": 2270, "spudDate": "2025-05-30",
+        "tops": [["Talang Akar", 1230], ["Baturaja", 1840], ["Gumai", 2140]],
+        "log": [0.3,0.5,0.35,0.45,0.6,0.3,0.5,0.35,0.45,0.3,0.55,0.35,0.5,0.3,0.45,0.35,0.5,0.3,0.4,0.35]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.073, -10.706] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-13", "name": "Sumur Pasak-13", "status": "active",
+        "depth": 1950, "spudDate": "2025-07-11",
+        "tops": [["Talang Akar", 1090], ["Baturaja", 1680]],
+        "log": [0.35,0.45,0.3,0.55,0.4,0.3,0.5,0.35,0.45,0.3,0.55,0.4,0.3,0.5,0.35,0.45,0.3,0.5,0.4,0.35]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.091, -10.734] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PSK-14", "name": "Sumur Pasak-14", "status": "dry",
+        "depth": 1380, "spudDate": "2025-08-25",
+        "tops": [["Talang Akar", 860]],
+        "log": [0.6,0.62,0.58,0.6,0.55,0.62,0.58,0.6,0.55,0.6,0.58,0.62,0.55,0.6,0.58,0.6,0.55,0.62,0.58,0.6]
+      },
+      "geometry": { "type": "Point", "coordinates": [123.065, -10.737] }
+    },
+    {"type":"Feature","properties":{"id":"ROT-BR-01","name":"Sumur Dummy Barat-01","status":"active","depth":2050,"spudDate":"2025-01-10","tops":[["Talang Akar",1180],["Baturaja",1710],["Gumai",1980]],"log":[0.3,0.4,0.5,0.35,0.45,0.55,0.3,0.4,0.5,0.35,0.45,0.55,0.3,0.4,0.5,0.35,0.45,0.55,0.3,0.4],"is_dummy":true},"geometry":{"type":"Point","coordinates":[122.878,-10.875]}},
+    {"type":"Feature","properties":{"id":"ROT-BR-02","name":"Sumur Dummy Barat-02","status":"dry","depth":1480,"spudDate":"2025-02-12","tops":[["Talang Akar",960]],"log":[0.55,0.6,0.58,0.62,0.55,0.6,0.58,0.62,0.55,0.6,0.58,0.62,0.55,0.6,0.58,0.62,0.55,0.6,0.58,0.62],"is_dummy":true},"geometry":{"type":"Point","coordinates":[122.887,-10.886]}},
+    {"type":"Feature","properties":{"id":"ROT-BR-03","name":"Sumur Dummy Barat-03","status":"active","depth":2180,"spudDate":"2025-03-08","tops":[["Talang Akar",1210],["Baturaja",1780],["Gumai",2090]],"log":[0.35,0.45,0.55,0.3,0.4,0.5,0.35,0.45,0.55,0.3,0.4,0.5,0.35,0.45,0.55,0.3,0.4,0.5,0.35,0.45],"is_dummy":true},"geometry":{"type":"Point","coordinates":[122.903,-10.872]}},
+    {"type":"Feature","properties":{"id":"ROT-BR-04","name":"Sumur Dummy Barat-04","status":"active","depth":2110,"spudDate":"2025-04-21","tops":[["Talang Akar",1160],["Baturaja",1740],["Gumai",2010]],"log":[0.4,0.5,0.35,0.45,0.55,0.3,0.4,0.5,0.35,0.45,0.55,0.3,0.4,0.5,0.35,0.45,0.55,0.3,0.4,0.5],"is_dummy":true},"geometry":{"type":"Point","coordinates":[122.911,-10.887]}},
+    {"type":"Feature","properties":{"id":"ROT-TM-01","name":"Sumur Dummy Timur-01","status":"active","depth":1990,"spudDate":"2025-05-05","tops":[["Talang Akar",1120],["Baturaja",1670],["Gumai",1900]],"log":[0.3,0.45,0.35,0.5,0.3,0.55,0.4,0.3,0.5,0.35,0.45,0.3,0.55,0.4,0.3,0.5,0.35,0.4,0.3,0.45],"is_dummy":true},"geometry":{"type":"Point","coordinates":[123.299,-10.665]}},
+    {"type":"Feature","properties":{"id":"ROT-TM-02","name":"Sumur Dummy Timur-02","status":"dry","depth":1530,"spudDate":"2025-06-11","tops":[["Talang Akar",990]],"log":[0.6,0.58,0.62,0.55,0.6,0.58,0.62,0.55,0.6,0.58,0.62,0.55,0.6,0.58,0.62,0.55,0.6,0.58,0.62,0.55],"is_dummy":true},"geometry":{"type":"Point","coordinates":[123.307,-10.653]}},
+    {"type":"Feature","properties":{"id":"ROT-TM-03","name":"Sumur Dummy Timur-03","status":"active","depth":2210,"spudDate":"2025-07-17","tops":[["Talang Akar",1250],["Baturaja",1840],["Gumai",2140]],"log":[0.25,0.4,0.3,0.55,0.35,0.5,0.3,0.45,0.6,0.35,0.3,0.5,0.4,0.3,0.55,0.35,0.4,0.25,0.45,0.3],"is_dummy":true},"geometry":{"type":"Point","coordinates":[123.33,-10.667]}},
+    {"type":"Feature","properties":{"id":"ROT-TM-04","name":"Sumur Dummy Timur-04","status":"active","depth":2140,"spudDate":"2025-08-24","tops":[["Talang Akar",1190],["Baturaja",1770],["Gumai",2060]],"log":[0.4,0.3,0.5,0.35,0.55,0.3,0.45,0.4,0.3,0.5,0.35,0.55,0.3,0.45,0.4,0.3,0.5,0.35,0.4,0.45],"is_dummy":true},"geometry":{"type":"Point","coordinates":[123.337,-10.651]}},
+    {"type":"Feature","properties":{"id":"ROT-TL-01","name":"Sumur Dummy Timur Laut-01","status":"active","depth":2070,"spudDate":"2025-09-02","tops":[["Talang Akar",1170],["Baturaja",1730],["Gumai",1990]],"log":[0.3,0.4,0.25,0.5,0.35,0.6,0.4,0.3,0.55,0.45,0.3,0.5,0.65,0.4,0.3,0.5,0.35,0.25,0.4,0.3],"is_dummy":true},"geometry":{"type":"Point","coordinates":[123.319,-10.546]}},
+    {"type":"Feature","properties":{"id":"ROT-TL-02","name":"Sumur Dummy Timur Laut-02","status":"dry","depth":1440,"spudDate":"2025-09-19","tops":[["Talang Akar",920]],"log":[0.55,0.6,0.5,0.58,0.55,0.6,0.5,0.55,0.6,0.55,0.5,0.6,0.58,0.5,0.55,0.6,0.55,0.5,0.6,0.55],"is_dummy":true},"geometry":{"type":"Point","coordinates":[123.327,-10.558]}},
+    {"type":"Feature","properties":{"id":"ROT-TL-03","name":"Sumur Dummy Timur Laut-03","status":"active","depth":2260,"spudDate":"2025-09-23","tops":[["Talang Akar",1280],["Baturaja",1870],["Gumai",2170]],"log":[0.4,0.25,0.5,0.3,0.55,0.35,0.6,0.3,0.45,0.55,0.3,0.5,0.4,0.3,0.55,0.35,0.45,0.3,0.5,0.4],"is_dummy":true},"geometry":{"type":"Point","coordinates":[123.345,-10.547]}},
+    {"type":"Feature","properties":{"id":"ROT-TL-04","name":"Sumur Dummy Timur Laut-04","status":"active","depth":2190,"spudDate":"2025-09-28","tops":[["Talang Akar",1220],["Baturaja",1810],["Gumai",2100]],"log":[0.25,0.4,0.3,0.55,0.35,0.5,0.3,0.45,0.6,0.35,0.3,0.5,0.4,0.3,0.55,0.35,0.4,0.25,0.45,0.3],"is_dummy":true},"geometry":{"type":"Point","coordinates":[123.352,-10.56]}}
+  ]
+}

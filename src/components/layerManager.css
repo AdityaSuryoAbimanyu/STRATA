@@ -1,0 +1,566 @@
+/* Manajer layer bertema (SpatialPanel). Prefiks lm- */
+.lm-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.lm-head .sb-title {
+  margin: 0;
+}
+.lm-bulk {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-mute);
+  font-size: 11.5px;
+}
+.lm-bulk button {
+  height: 24px;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: none;
+  color: var(--ink-dim);
+  font-size: 11.5px;
+  cursor: pointer;
+}
+.lm-bulk button:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--ink);
+}
+.lm-bulk button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.lm-search,
+.lm-find {
+  width: 100%;
+  height: 34px;
+  margin-bottom: 10px;
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--ink);
+  font-size: 12.5px;
+}
+.lm-search::placeholder,
+.lm-find::placeholder {
+  color: var(--ink-mute);
+}
+.lm-filterbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  padding: 7px 8px 7px 10px;
+  border: 1px solid var(--accent-line);
+  border-radius: 9px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+}
+.lm-filterbar span {
+  flex: 1;
+}
+.lm-filterbar button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-size: 12px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+/* Kelompok tema */
+.lm-group + .lm-group {
+  margin-top: 4px;
+}
+.lm-group-h {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  height: 34px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+.lm-group-h:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+.lm-gi {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  background: var(--panel3);
+  color: var(--ink-dim);
+}
+.lm-gl {
+  flex: 1;
+}
+.lm-gc {
+  min-width: 34px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--ink-mute);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 20px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.lm-gc.on {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.lm-caret {
+  display: inline-flex;
+  color: var(--ink-mute);
+  transition: transform 0.15s;
+}
+.lm-group.folded .lm-caret {
+  transform: rotate(-90deg);
+}
+.lm-items {
+  margin: 2px 0 6px 15px;
+  padding-left: 9px;
+  border-left: 1px solid var(--line);
+}
+
+/* Baris layer */
+.lm-row {
+  border-radius: 9px;
+}
+.lm-row.open {
+  margin: 4px 0;
+  background: rgba(255, 255, 255, 0.025);
+  box-shadow: 0 0 0 1px var(--line) inset;
+}
+.lm-main {
+  display: flex;
+  align-items: center;
+}
+.lm-toggle {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 7px 4px 7px 6px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.lm-toggle:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+.lm-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+.lm-name {
+  overflow: hidden;
+  color: var(--ink);
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.lm-row:not(.on) .lm-name {
+  color: var(--ink-dim);
+}
+.lm-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  margin-top: 1px;
+  overflow: hidden;
+  color: var(--ink-mute);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.lm-meta > span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.lm-filtered {
+  color: var(--accent);
+}
+.lm-more {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  color: var(--ink-mute);
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+.lm-more:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ink);
+}
+.lm-more[aria-expanded="true"] {
+  transform: rotate(180deg);
+  color: var(--ink);
+}
+.lm-legend {
+  margin: 0 0 6px 33px;
+  padding: 0;
+  list-style: none;
+}
+.lm-legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 0;
+  color: var(--ink-dim);
+  font-size: 11.5px;
+}
+.lm-legend.compact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+}
+.lm-legend.compact i {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+}
+.lm-legend.compact li.more {
+  color: var(--ink-mute);
+}
+
+/* Detail layer */
+.lm-detail {
+  padding: 2px 10px 12px;
+}
+.lm-actions {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.lm-actions button,
+.lm-within,
+.lm-range button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--ink-dim);
+  font-size: 12px;
+  cursor: pointer;
+}
+.lm-actions button:hover:not(:disabled),
+.lm-within:hover,
+.lm-range button:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--ink);
+}
+.lm-actions button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.lm-tabs {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 10px;
+  padding: 2px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.22);
+}
+.lm-tabs button {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 26px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--ink-mute);
+  font-size: 11.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.lm-tabs button.on {
+  background: var(--panel3);
+  color: var(--ink);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05) inset;
+}
+.lm-chart {
+  margin-bottom: 10px;
+}
+.lm-chart-h {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+  color: var(--ink-dim);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+.lm-chart-h small {
+  color: var(--ink-mute);
+  font-size: 10.5px;
+  font-weight: 400;
+}
+.lm-note {
+  margin: 8px 0 0;
+  color: var(--ink-dim);
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+.lm-note.warn {
+  color: #e9c27f;
+}
+.lm-note b {
+  color: var(--ink);
+  font-weight: 600;
+}
+.lm-field {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: var(--ink-dim);
+  font-size: 12px;
+}
+.lm-field input[type="range"] {
+  accent-color: var(--accent);
+}
+.lm-field select,
+.lm-filter select,
+.lm-range input {
+  height: 30px;
+  min-width: 0;
+  padding: 0 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: 7px;
+  background: var(--panel3);
+  color: var(--ink);
+  font-size: 12px;
+}
+.lm-field select {
+  grid-column: 2 / 4;
+}
+.lm-field output {
+  min-width: 34px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.lm-facts {
+  display: grid;
+  gap: 0;
+  margin: 0;
+}
+.lm-facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+}
+.lm-facts dt {
+  color: var(--ink-mute);
+}
+.lm-facts dd {
+  margin: 0;
+  color: var(--ink);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.lm-facts dd.missing {
+  color: var(--ink-mute);
+  font-style: italic;
+}
+.lm-facts dd.mono {
+  font-size: 11px;
+}
+.lm-fields {
+  margin-top: 10px;
+  color: var(--ink-mute);
+  font-size: 11.5px;
+}
+.lm-fields > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+}
+.lm-fields code {
+  font-size: 10.5px;
+}
+.lm-fields em {
+  color: var(--ink-mute);
+  font-size: 11px;
+  font-style: normal;
+}
+
+/* Filter */
+.lm-filter-row {
+  display: flex;
+  margin-bottom: 8px;
+}
+.lm-filter select {
+  width: 100%;
+}
+.lm-chips {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+.lm-chips li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 4px 4px 9px;
+  border: 1px solid var(--accent-line);
+  border-radius: 7px;
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-size: 11.5px;
+}
+.lm-chips li span {
+  flex: 1;
+  min-width: 0;
+}
+.lm-chips button {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: 5px;
+  background: none;
+  color: var(--ink-dim);
+  cursor: pointer;
+}
+.lm-chips button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--ink);
+}
+.lm-values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  max-height: 180px;
+  margin-bottom: 8px;
+  overflow-y: auto;
+}
+.lm-values button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 26px;
+  padding: 2px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: none;
+  color: var(--ink-dim);
+  font-size: 11.5px;
+  text-align: left;
+  cursor: pointer;
+}
+.lm-values button em {
+  color: var(--ink-mute);
+  font-size: 10.5px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}
+.lm-values button:hover {
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.05);
+}
+.lm-values button.on {
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+.lm-range {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: end;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.lm-range label {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  color: var(--ink-mute);
+  font-size: 11px;
+}
+.lm-within {
+  width: 100%;
+  justify-content: flex-start;
+}
+
+/* Kerangka muat */
+.lm-skel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 6px 0;
+}
+.lm-skel i {
+  display: block;
+  height: 12px;
+  border-radius: 4px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.04),
+    rgba(255, 255, 255, 0.09),
+    rgba(255, 255, 255, 0.04)
+  );
+  background-size: 200% 100%;
+  animation: lm-shimmer 1.2s linear infinite;
+}
+.lm-skel i:nth-child(2) {
+  width: 80%;
+}
+.lm-skel i:nth-child(3) {
+  width: 60%;
+}
+@keyframes lm-shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lm-skel i {
+    animation: none;
+  }
+}

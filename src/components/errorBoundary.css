@@ -1,0 +1,46 @@
+.eb-box {
+  width: min(520px, 92vw);
+  padding: 24px;
+}
+.eb-box h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+.eb-box p {
+  margin: 0 0 12px;
+  color: var(--ink-dim);
+  line-height: 1.5;
+}
+.eb-box pre {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  overflow: auto;
+  max-height: 140px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel2);
+  color: var(--accent);
+  font: 12px/1.5 var(--mono);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.eb-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.eb-actions button {
+  padding: 7px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: none;
+  color: var(--ink);
+  font-size: 13px;
+  cursor: pointer;
+}
+.eb-actions button:first-child {
+  border: 0;
+  background: var(--accent);
+  color: #1a1410;
+  font-weight: 600;
+}

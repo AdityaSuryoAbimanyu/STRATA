@@ -1,0 +1,314 @@
+/* Dialog analisis pendidikan */
+.ana-modal {
+  width: min(1180px, 96vw);
+  height: min(880px, 94vh);
+  overflow: hidden;
+}
+.ana-sub {
+  margin-top: 4px;
+  color: var(--ink-mute);
+  font-size: 12px;
+}
+.ana-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 16px 20px 24px;
+}
+.ana-empty {
+  max-width: 480px;
+  margin: 48px auto;
+  color: var(--ink-dim);
+  line-height: 1.6;
+  text-align: center;
+}
+.ana-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.ana-kpis div,
+.ana-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel2);
+}
+.ana-kpis div {
+  padding: 12px 14px;
+}
+.ana-kpis small {
+  display: block;
+  color: var(--ink-mute);
+  font-size: 10px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.ana-kpis strong {
+  display: block;
+  margin-top: 3px;
+  overflow: hidden;
+  font-family: var(--display, inherit);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ana-kpis span {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink-dim);
+  font-size: 11px;
+}
+.ana-card {
+  min-width: 0;
+  padding: 16px;
+}
+.ana-wide {
+  margin-bottom: 14px;
+}
+.ana-card h4 {
+  margin: 0;
+  font-size: 14px;
+}
+.ana-card > p {
+  margin: 2px 0 12px;
+  color: var(--ink-mute);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.ana-sum {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.ana-sum li {
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+.ana-sum li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.ana-sum strong {
+  color: var(--accent);
+  font-weight: 600;
+}
+.ana-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 14px;
+}
+.ana-grid-2 > * {
+  grid-column: span 12;
+}
+@media (min-width: 900px) {
+  .ana-c7 {
+    grid-column: span 7;
+  }
+  .ana-c5 {
+    grid-column: span 5;
+  }
+}
+.ana-w {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin-bottom: 12px;
+}
+.ana-w label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-dim);
+  font-size: 12px;
+}
+.ana-w label span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 92px;
+}
+.ana-w i {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+}
+.ana-w input {
+  width: 96px;
+}
+.ana-w output {
+  min-width: 32px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.ana-w button {
+  margin-left: auto;
+  padding: 5px 11px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: none;
+  color: var(--ink-dim);
+  font-size: 12px;
+  cursor: pointer;
+}
+.ana-scroll {
+  max-height: 380px;
+  overflow: auto;
+}
+.ana-tb {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+}
+.ana-tb th {
+  position: sticky;
+  top: 0;
+  padding: 6px 8px;
+  background: var(--panel2);
+  color: var(--ink-mute);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-align: right;
+  text-transform: uppercase;
+}
+.ana-tb td {
+  padding: 7px 8px;
+  border-top: 1px solid var(--line);
+  text-align: right;
+  white-space: nowrap;
+}
+.ana-tb th:nth-child(-n + 2),
+.ana-tb td:nth-child(-n + 2) {
+  text-align: left;
+}
+.ana-tb td:nth-child(2) {
+  color: var(--ink);
+}
+.ana-tb td:first-child {
+  color: var(--ink-mute);
+}
+.ana-tb tbody tr {
+  cursor: pointer;
+}
+.ana-tb tbody tr:hover td,
+.ana-tb tbody tr:focus-visible td {
+  background: rgba(224, 164, 88, 0.1);
+}
+.ana-tb tbody tr:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.ana-bar {
+  display: flex;
+  width: 110px;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: rgba(231, 237, 233, 0.07);
+}
+.ana-bar u {
+  display: block;
+  height: 100%;
+  text-decoration: none;
+}
+.ana-card svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ana-ax {
+  fill: var(--ink-mute);
+  font-size: 10px;
+}
+.ana-pt {
+  fill: var(--ink-dim);
+  font-size: 9px;
+  pointer-events: none;
+}
+.ana-q {
+  fill: var(--ink-mute);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.ana-med {
+  stroke: var(--ink-mute);
+  stroke-dasharray: 4 4;
+  opacity: 0.7;
+}
+.ana-grid {
+  stroke: var(--line);
+}
+.ana-foot {
+  margin: 16px 0 0;
+  color: var(--ink-mute);
+  font-size: 12px;
+  line-height: 1.6;
+}
+@media (max-width: 700px) {
+  .ana-modal {
+    width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
+  }
+}
+
+/* Panduan membaca angka (Strata Pro) */
+.ana-guide summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  cursor: pointer;
+  list-style: none;
+}
+.ana-guide summary::-webkit-details-marker {
+  display: none;
+}
+.ana-guide summary h4 {
+  margin: 0;
+}
+.ana-guide summary h4::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 10px 2px 0;
+  border-right: 1.5px solid var(--ink-mute);
+  border-bottom: 1.5px solid var(--ink-mute);
+  transform: rotate(-45deg);
+  transition: transform 0.15s;
+}
+.ana-guide[open] summary h4::before {
+  transform: rotate(45deg);
+}
+.ana-guide summary span {
+  color: var(--ink-mute);
+  font-size: 12px;
+}
+.ana-guide dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 14px 24px;
+  margin: 14px 0 0;
+}
+.ana-guide dt {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+.ana-guide dd {
+  margin: 4px 0 0;
+  color: var(--ink-dim);
+  font-size: 12.5px;
+  line-height: 1.6;
+}

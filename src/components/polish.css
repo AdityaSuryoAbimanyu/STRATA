@@ -1,0 +1,189 @@
+/* Lapisan polesan aditif: toast, sambutan, indikator pemuatan, kontrol peta.
+   Tidak menimpa tema Anda; hanya menambah. Impor lewat Toaster/WelcomeCard. */
+
+/* Indikator pemuatan di bawah topbar */
+.topbar {
+  position: relative;
+}
+.tb-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+.tb-progress.on {
+  opacity: 1;
+}
+.tb-progress::after {
+  content: "";
+  display: block;
+  width: 34%;
+  height: 100%;
+  background: var(--accent);
+  animation: tb-slide 1.1s ease-in-out infinite;
+}
+@keyframes tb-slide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(300%);
+  }
+}
+
+/* Toast */
+.toaster {
+  position: fixed;
+  z-index: 10002;
+  bottom: 22px;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.toast {
+  max-width: min(420px, 92vw);
+  padding: 9px 16px;
+  border: 1px solid rgba(160, 180, 170, 0.28);
+  border-radius: 10px;
+  background: rgba(13, 21, 19, 0.96);
+  color: var(--ink);
+  font-size: 13px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  animation: toast-in 0.22s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.toast.error {
+  border-color: rgba(224, 120, 100, 0.6);
+  color: #f1b4a8;
+}
+.toast.success {
+  border-color: rgba(95, 208, 168, 0.5);
+}
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Sambutan */
+.wc-box {
+  width: min(520px, 92vw);
+  padding: 26px;
+}
+.wc-box h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+.wc-lead {
+  margin: 0 0 16px;
+  color: var(--ink-dim);
+  line-height: 1.6;
+}
+.wc-steps {
+  margin: 0 0 20px;
+  padding-left: 20px;
+  color: var(--ink-dim);
+  line-height: 1.7;
+}
+.wc-steps li {
+  padding-left: 4px;
+}
+.wc-steps b {
+  color: var(--ink);
+}
+.wc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.wc-actions button {
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: none;
+  color: var(--ink);
+  font-size: 13px;
+  cursor: pointer;
+}
+.wc-actions button:hover {
+  border-color: var(--ink-mute);
+  background: rgba(231, 237, 233, 0.05);
+}
+.wc-actions .wc-go {
+  border: 0;
+  background: var(--accent);
+  color: #1a1410;
+  font-weight: 600;
+}
+kbd {
+  padding: 1px 6px;
+  border: 1px solid var(--line);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  background: var(--panel2);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9em;
+}
+
+/* Kontrol peta: zoom lebih lega, tepi halus, vinyet tipis */
+.leaflet-bar {
+  border-radius: 10px;
+  overflow: hidden;
+}
+.leaflet-bar a {
+  width: 34px;
+  height: 34px;
+  line-height: 34px;
+  font-size: 18px;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+.leaflet-bar a:hover {
+  color: var(--accent);
+}
+.map-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 401;
+  pointer-events: none;
+  box-shadow: inset 0 0 120px rgba(4, 8, 7, 0.38);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tb-progress::after,
+  .toast {
+    animation: none;
+  }
+}
+
+/* Sidebar data spasial: nama layer terbaca penuh, layer aktif ditandai */
+.sp-row .sp-name {
+  display: -webkit-box;
+  overflow: hidden;
+  white-space: normal;
+  line-height: 1.25;
+  word-break: break-word;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.sp-row:has(.sb-switch input:checked) {
+  background: rgba(224, 164, 88, 0.05);
+  box-shadow: inset 2px 0 var(--accent);
+}

@@ -1,0 +1,201 @@
+/* WellPanel dan WellLogChart.
+   Menggantikan .tops-table, .btn-secondary, dan .btn3d lama untuk panel ini. */
+
+.panel-head h3 {
+  letter-spacing: -0.01em;
+}
+.wp-sub {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+.wp-sub small {
+  color: var(--ink-mute);
+  font-size: 11px;
+}
+.panel-head button {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+}
+.panel-head button:hover {
+  background: rgba(231, 237, 233, 0.08);
+  color: var(--ink);
+}
+.panel-head button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.wp-title {
+  margin: 20px 0 8px;
+  color: var(--ink-dim);
+  font-size: 12px;
+  font-weight: 600;
+}
+.panel-body .wp-title:first-child {
+  margin-top: 0;
+}
+
+.wp-tiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.wp-tiles > div {
+  padding: 8px 10px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.wp-tiles .wide {
+  grid-column: 1/-1;
+}
+.wp-tiles small {
+  display: block;
+  color: var(--ink-mute);
+  font-size: 11px;
+}
+.wp-tiles strong {
+  display: block;
+  margin-top: 3px;
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.wp-column {
+  display: flex;
+  height: 12px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px rgba(231, 237, 233, 0.15);
+}
+.wp-column span {
+  flex-basis: 0;
+  min-width: 2px;
+}
+.wp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.wp-table th {
+  padding: 4px 0;
+  color: var(--ink-mute);
+  font-size: 11px;
+  font-weight: 500;
+  text-align: right;
+}
+.wp-table th:first-child,
+.wp-table td:first-child {
+  text-align: left;
+}
+.wp-table td {
+  padding: 6px 0;
+  border-top: 1px solid rgba(34, 50, 45, 0.8);
+  color: var(--ink-dim);
+  text-align: right;
+}
+.wp-table td:first-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+}
+.wp-table .sw {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+.wp-empty {
+  padding: 10px;
+  border: 1px dashed var(--line);
+  border-radius: 6px;
+  color: var(--ink-mute);
+  font-size: 12px;
+}
+
+.wp-btn {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 9px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.wp-btn.secondary {
+  border: 1px solid var(--line);
+  background: none;
+  color: var(--ink);
+}
+.wp-btn.secondary:hover:not(:disabled) {
+  border-color: var(--ink-mute);
+  background: rgba(231, 237, 233, 0.05);
+}
+.wp-btn.primary {
+  margin-top: 16px;
+  border: 0;
+  background: var(--accent);
+  color: #1a1410;
+  font-weight: 600;
+}
+.wp-btn.primary:hover {
+  filter: brightness(1.08);
+}
+.wp-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.wp-btn:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* Grafik log */
+.wlc {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: pan-y;
+}
+.wlc text {
+  fill: var(--ink-mute);
+  font-size: 9px;
+  font-variant-numeric: tabular-nums;
+}
+.wlc-grid {
+  stroke: var(--line);
+  stroke-width: 0.6;
+}
+.wlc-axis {
+  stroke: var(--ink-mute);
+  stroke-width: 0.8;
+}
+.wlc-cursor {
+  stroke: var(--ink-dim);
+  stroke-width: 0.8;
+  stroke-dasharray: 3 3;
+}
+.wlc text.wlc-readout {
+  fill: var(--ink);
+  font-size: 10px;
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: var(--panel2);
+  stroke-width: 3px;
+}
+.wlc-empty {
+  display: grid;
+  place-items: center;
+  min-height: 60px;
+  color: var(--ink-mute);
+  font-size: 12px;
+}

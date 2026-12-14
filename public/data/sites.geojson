@@ -1,0 +1,123 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "description": "Wilayah site dummy sementara, dibagi berdasarkan lokasi sumur dan dibatasi oleh polygon blok kerja.",
+    "is_dummy": true
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SITE-01",
+        "name": "Site Barat Laut",
+        "block_id": "BLK-PASAK",
+        "is_dummy": true,
+        "well_ids": ["PSK-01", "PSK-02", "PSK-07", "PSK-12"]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [123.06, -10.705],
+          [123.07901020227185, -10.701197959545631],
+          [123.08035107044662, -10.722556792268215],
+          [123.0798648948312, -10.723170563076419],
+          [123.05408757278322, -10.722175145566416],
+          [123.052, -10.718],
+          [123.06, -10.705]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SITE-02",
+        "name": "Site Timur Laut",
+        "block_id": "BLK-PASAK",
+        "is_dummy": true,
+        "well_ids": ["PSK-05", "PSK-11"]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [123.08035107044662, -10.722556792268215],
+          [123.07901020227185, -10.701197959545631],
+          [123.095, -10.698],
+          [123.108, -10.72],
+          [123.10664996434863, -10.721650043573892],
+          [123.08035107044662, -10.722556792268215]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SITE-03",
+        "name": "Site Barat Daya",
+        "block_id": "BLK-PASAK",
+        "is_dummy": true,
+        "well_ids": ["PSK-04", "PSK-06", "PSK-10", "PSK-14"]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [123.0798648948312, -10.723170563076419],
+          [123.07935264591416, -10.740478949416309],
+          [123.062, -10.738],
+          [123.05408757278322, -10.722175145566416],
+          [123.0798648948312, -10.723170563076419]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SITE-04",
+        "name": "Site Timur Daya",
+        "block_id": "BLK-PASAK",
+        "is_dummy": true,
+        "well_ids": ["PSK-03", "PSK-08", "PSK-09", "PSK-13"]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [123.0798648948312, -10.723170563076419],
+          [123.08035107044662, -10.722556792268215],
+          [123.10664996434863, -10.721650043573892],
+          [123.09, -10.742],
+          [123.07935264591416, -10.740478949416309],
+          [123.0798648948312, -10.723170563076419]
+        ]]
+      }
+    }
+    ,{
+      "type": "Feature",
+      "properties": { "id": "SITE-05", "name": "Site Rote Barat A", "block_id": "BLK-DUMMY-01", "is_dummy": true, "well_ids": ["ROT-BR-01", "ROT-BR-02"] },
+      "geometry": { "type": "Polygon", "coordinates": [[[122.87,-10.86],[122.895,-10.86],[122.895,-10.90],[122.87,-10.90],[122.87,-10.86]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "SITE-06", "name": "Site Rote Barat B", "block_id": "BLK-DUMMY-01", "is_dummy": true, "well_ids": ["ROT-BR-03", "ROT-BR-04"] },
+      "geometry": { "type": "Polygon", "coordinates": [[[122.895,-10.86],[122.92,-10.86],[122.92,-10.90],[122.895,-10.90],[122.895,-10.86]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "SITE-07", "name": "Site Rote Timur A", "block_id": "BLK-DUMMY-02", "is_dummy": true, "well_ids": ["ROT-TM-01", "ROT-TM-02"] },
+      "geometry": { "type": "Polygon", "coordinates": [[[123.29,-10.64],[123.32,-10.64],[123.32,-10.68],[123.29,-10.68],[123.29,-10.64]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "SITE-08", "name": "Site Rote Timur B", "block_id": "BLK-DUMMY-02", "is_dummy": true, "well_ids": ["ROT-TM-03", "ROT-TM-04"] },
+      "geometry": { "type": "Polygon", "coordinates": [[[123.32,-10.64],[123.35,-10.64],[123.35,-10.68],[123.32,-10.68],[123.32,-10.64]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "SITE-09", "name": "Site Rote Timur Laut A", "block_id": "BLK-DUMMY-03", "is_dummy": true, "well_ids": ["ROT-TL-01", "ROT-TL-02"] },
+      "geometry": { "type": "Polygon", "coordinates": [[[123.31,-10.53],[123.335,-10.53],[123.335,-10.57],[123.31,-10.57],[123.31,-10.53]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "SITE-10", "name": "Site Rote Timur Laut B", "block_id": "BLK-DUMMY-03", "is_dummy": true, "well_ids": ["ROT-TL-03", "ROT-TL-04"] },
+      "geometry": { "type": "Polygon", "coordinates": [[[123.335,-10.53],[123.36,-10.53],[123.36,-10.57],[123.335,-10.57],[123.335,-10.53]]] }
+    }
+  ]
+}

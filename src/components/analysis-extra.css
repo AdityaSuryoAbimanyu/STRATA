@@ -1,0 +1,144 @@
+/* Tambahan AnalysisModal: ekspor, catatan data, skema bobot, tafsir, panduan istilah, uji sensitivitas */
+.ana-actions {
+  display: flex;
+  gap: 8px;
+}
+.ana-quality {
+  margin: 0 0 14px;
+  padding: 10px 14px;
+  border: 1px solid var(--accent-line, rgba(224, 164, 88, 0.5));
+  border-radius: 10px;
+  background: rgba(224, 164, 88, 0.08);
+  color: var(--ink-dim);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+.ana-quality strong {
+  color: var(--accent);
+}
+.ana-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.ana-presets button {
+  height: 28px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--ink-dim);
+  font-size: 12px;
+  cursor: pointer;
+}
+.ana-presets button.on {
+  border-color: var(--accent-line, rgba(224, 164, 88, 0.5));
+  background: var(--accent-soft, rgba(224, 164, 88, 0.14));
+  color: var(--ink);
+}
+.ana-read {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--ink-dim);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+.ana-read strong {
+  color: var(--ink);
+}
+.ana-how {
+  margin-top: 10px;
+  font-size: 12.5px;
+}
+.ana-how summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-mute);
+  cursor: pointer;
+  list-style: none;
+}
+.ana-how summary::-webkit-details-marker {
+  display: none;
+}
+.ana-how summary::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s;
+}
+.ana-how[open] summary::before {
+  transform: rotate(45deg);
+}
+.ana-how summary:hover {
+  color: var(--ink);
+}
+.ana-how div {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+  color: var(--ink-dim);
+  line-height: 1.6;
+}
+.ana-gloss {
+  padding: 0;
+  margin-top: 14px;
+}
+.ana-gloss summary {
+  padding: 14px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ana-gloss dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 0 24px;
+  margin: 0;
+  padding: 0 16px 14px;
+}
+.ana-gloss dl div {
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+.ana-gloss dt {
+  color: var(--ink);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+.ana-gloss dd {
+  margin: 2px 0 0;
+  color: var(--ink-mute);
+  font-size: 12px;
+  line-height: 1.55;
+}
+.ana-sens th {
+  text-align: center;
+  white-space: nowrap;
+}
+.ana-sens th:first-child,
+.ana-sens td:first-child {
+  text-align: left;
+}
+.ana-sens td.rk {
+  text-align: center;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.ana-sens-card .ana-sum {
+  margin-top: 12px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ana-how summary::before {
+    transition: none;
+  }
+}

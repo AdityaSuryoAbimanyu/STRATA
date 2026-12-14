@@ -1,0 +1,136 @@
+/* Pencarian global */
+.pl-trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  margin-right: 12px;
+  padding: 6px 8px 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel2);
+  color: var(--ink-dim);
+  font-size: 12px;
+  cursor: pointer;
+}
+.pl-trigger:hover {
+  color: var(--ink);
+  border-color: var(--ink-mute);
+}
+.pl-trigger kbd {
+  padding: 1px 6px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font: inherit;
+  font-size: 10px;
+  color: var(--ink-mute);
+}
+.pl-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 12vh;
+  background: rgba(6, 10, 9, 0.7);
+}
+.pl-box {
+  display: flex;
+  flex-direction: column;
+  width: min(560px, 94vw);
+  max-height: 68vh;
+  overflow: hidden;
+  background: var(--panel);
+  border: 1px solid rgba(143, 163, 154, 0.3);
+  border-radius: 10px;
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.55);
+}
+.pl-box input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  color: var(--ink);
+  font-size: 15px;
+  outline: none;
+}
+.pl-box input::placeholder {
+  color: var(--ink-mute);
+}
+.pl-box ul {
+  flex: 1;
+  margin: 0;
+  padding: 6px;
+  overflow-y: auto;
+  list-style: none;
+}
+.pl-box li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.pl-box li.active {
+  background: rgba(224, 164, 88, 0.14);
+  box-shadow: inset 2px 0 var(--accent);
+}
+.pl-kind {
+  flex-shrink: 0;
+  min-width: 46px;
+  padding: 1px 7px;
+  border-radius: 10px;
+  background: var(--panel2);
+  color: var(--ink-dim);
+  font-size: 11px;
+  text-align: center;
+}
+.pl-kind.well {
+  color: var(--well-active);
+}
+.pl-kind.block {
+  color: var(--accent);
+}
+.pl-kind.layer {
+  color: #5a8fb5;
+}
+.pl-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pl-sub {
+  color: var(--ink-mute);
+  font-size: 11px;
+  white-space: nowrap;
+}
+.pl-box li.pl-empty {
+  cursor: default;
+  color: var(--ink-mute);
+}
+.pl-foot {
+  display: flex;
+  gap: 16px;
+  padding: 8px 14px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-mute);
+  font-size: 11px;
+}
+@media (max-width: 700px) {
+  .pl-trigger kbd,
+  .pl-foot {
+    display: none;
+  }
+  .pl-trigger {
+    margin-right: 8px;
+  }
+  .pl-sub {
+    display: none;
+  }
+}

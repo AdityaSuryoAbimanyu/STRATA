@@ -1,0 +1,326 @@
+/* Panel detail objek. Prefiks ix- (memakai kerangka .panel milik WellPanel) */
+.ix-panel {
+  animation: ix-in 0.18s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@keyframes ix-in {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+}
+.ix-head {
+  gap: 12px;
+}
+.ix-head h3 {
+  margin: 6px 0 2px;
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.ix-head small {
+  color: var(--ink-mute);
+  font-size: 11.5px;
+}
+.ix-cat {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 1px 9px 1px 7px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--ink-dim);
+  font-size: 11px;
+  line-height: 18px;
+}
+.ix-cat i {
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: var(--c);
+}
+.ix-tabs {
+  display: flex;
+  gap: 2px;
+  padding: 0 12px;
+  border-bottom: 1px solid var(--line);
+}
+.ix-tabs button {
+  position: relative;
+  height: 38px;
+  padding: 0 9px;
+  border: 0;
+  background: none;
+  color: var(--ink-mute);
+  font-size: 12px;
+  font-weight: 550;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.ix-tabs button:hover {
+  color: var(--ink-dim);
+}
+.ix-tabs button.on {
+  color: var(--ink);
+}
+.ix-tabs button.on::after {
+  content: "";
+  position: absolute;
+  left: 9px;
+  right: 9px;
+  bottom: -1px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+}
+.ix-body {
+  padding-top: 14px;
+}
+.ix-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.ix-stats .ch-stat:only-child {
+  grid-column: 1 / -1;
+}
+.ix-keys {
+  margin: 0 0 12px;
+}
+.ix-keys div {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 12.5px;
+}
+.ix-keys dt {
+  color: var(--ink-mute);
+}
+.ix-keys dd {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 550;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.ix-where {
+  display: flex;
+  gap: 9px;
+  margin-bottom: 14px;
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--ink-dim);
+  font-size: 12px;
+  line-height: 1.45;
+}
+.ix-where svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: var(--ink-mute);
+}
+.ix-where small {
+  color: var(--ink-mute);
+}
+.ix-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.ix-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 32px;
+  padding: 0 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--ink-dim);
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+.ix-actions button:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--ink);
+}
+.ix-actions button:first-child {
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.ix-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.ix-attrs {
+  width: 100%;
+  margin-bottom: 10px;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.ix-attrs th,
+.ix-attrs td {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.ix-attrs th {
+  width: 52%;
+  padding-right: 10px;
+  color: var(--ink-mute);
+  font-weight: 500;
+}
+.ix-attrs th code {
+  display: block;
+  width: max-content;
+  margin-top: 2px;
+  padding: 0 4px;
+  font-size: 10px;
+}
+.ix-attrs td {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.ix-block + .ix-block {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.ix-block h4 {
+  margin: 0 0 8px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+.ix-lead {
+  margin: 0 0 10px;
+  color: var(--ink-dim);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.ix-prof + .ix-prof {
+  margin-top: 8px;
+}
+.ix-prof-h {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 2px;
+  font-size: 12.5px;
+}
+.ix-prof-h i,
+.ix-related i,
+.ix-near i {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+}
+.ix-prof-h span {
+  flex: 1;
+  color: var(--ink);
+}
+.ix-prof-h b {
+  color: var(--ink-dim);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.ix-method {
+  margin-top: 10px;
+  color: var(--ink-dim);
+  font-size: 11.5px;
+}
+.ix-method summary {
+  color: var(--ink-mute);
+  cursor: pointer;
+}
+.ix-method p {
+  margin: 6px 0 0;
+  line-height: 1.5;
+}
+.ix-method b {
+  color: var(--ink);
+}
+.ix-related,
+.ix-near {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ix-related button,
+.ix-near button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 36px;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+.ix-related button:hover,
+.ix-near button:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+.ix-related span,
+.ix-near span {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  font-size: 12.5px;
+}
+.ix-related small,
+.ix-near small {
+  overflow: hidden;
+  color: var(--ink-mute);
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ix-related button {
+  flex-wrap: wrap;
+}
+.ix-related button small {
+  flex-basis: 100%;
+  padding-left: 17px;
+}
+.ix-near b {
+  flex-shrink: 0;
+  color: var(--ink-dim);
+  font-size: 12px;
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+}
+.ix-foot,
+.ix-empty {
+  margin: 8px 0 0;
+  color: var(--ink-mute);
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ix-panel {
+    animation: none;
+  }
+}

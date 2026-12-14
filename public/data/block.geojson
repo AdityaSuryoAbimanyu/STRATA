@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "BLK-PASAK", "name": "Blok Pasak", "phase": "Eksplorasi", "area_km2": 184, "is_dummy": false },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [123.060, -10.705],
+          [123.095, -10.698],
+          [123.108, -10.720],
+          [123.090, -10.742],
+          [123.062, -10.738],
+          [123.052, -10.718],
+          [123.060, -10.705]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "BLK-DUMMY-01", "name": "Blok Dummy Barat Daya", "phase": "Data dummy", "area_km2": 22, "is_dummy": true },
+      "geometry": { "type": "Polygon", "coordinates": [[[122.87,-10.86],[122.92,-10.86],[122.92,-10.90],[122.87,-10.90],[122.87,-10.86]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "BLK-DUMMY-02", "name": "Blok Dummy Timur", "phase": "Data dummy", "area_km2": 25, "is_dummy": true },
+      "geometry": { "type": "Polygon", "coordinates": [[[123.29,-10.64],[123.35,-10.64],[123.35,-10.68],[123.29,-10.68],[123.29,-10.64]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "BLK-DUMMY-03", "name": "Blok Dummy Timur Laut", "phase": "Data dummy", "area_km2": 25, "is_dummy": true },
+      "geometry": { "type": "Polygon", "coordinates": [[[123.31,-10.53],[123.36,-10.53],[123.36,-10.57],[123.31,-10.57],[123.31,-10.53]]] }
+    }
+  ]
+}

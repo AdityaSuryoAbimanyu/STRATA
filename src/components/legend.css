@@ -1,0 +1,198 @@
+/* Legenda peta & simbol legenda */
+.lg-sym {
+  flex-shrink: 0;
+}
+.sb-layer .lg-sym,
+.sp-toggle .lg-sym {
+  margin-right: -2px;
+}
+
+.lg {
+  position: absolute;
+  z-index: 999;
+  top: 14px;
+  left: 14px;
+  width: 222px;
+  max-height: calc(100% - 96px);
+  display: flex;
+  flex-direction: column;
+  background: rgba(15, 26, 23, 0.94);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(143, 163, 154, 0.25);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  font-size: 12px;
+}
+.lg-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 8px 12px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.lg-caret {
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid var(--ink-dim);
+  border-bottom: 1.5px solid var(--ink-dim);
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform 0.15s;
+}
+.lg.collapsed .lg-caret {
+  transform: rotate(-45deg);
+}
+.lg-body {
+  overflow-y: auto;
+  padding: 0 12px 10px;
+  border-top: 1px solid var(--line);
+}
+.lg-sec {
+  margin-top: 10px;
+}
+.lg-sec h4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 4px;
+  color: var(--ink-dim);
+  font-size: 11px;
+  font-weight: 600;
+}
+.lg-sec h4 small {
+  color: var(--ink-mute);
+  font-size: 10px;
+  font-weight: 400;
+}
+.lg-sec ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lg-sec li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 0;
+  color: var(--ink);
+}
+.lg-sec li.dim {
+  opacity: 0.5;
+}
+.lg-label {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.lg-val {
+  color: var(--ink-mute);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.lg-foot {
+  display: block !important;
+  margin-top: 2px;
+  color: var(--ink-mute) !important;
+  font-size: 10px;
+}
+.lg-head:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+@media (max-width: 700px) {
+  .lg {
+    top: 54px;
+    left: 10px;
+    width: 200px;
+    max-height: 40%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lg-caret {
+    transition: none;
+  }
+}
+
+/* Legenda kelas atribut & pemilih kolom warna */
+.lg-sec li.lg-class {
+  padding-left: 16px;
+  color: var(--ink-dim);
+  font-size: 11px;
+}
+.lg-sec li.lg-field {
+  display: block;
+  padding: 1px 0 2px 16px;
+  color: var(--ink-mute);
+  font-size: 10px;
+}
+.sp-style {
+  margin-top: 10px;
+}
+.sp-style select {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Legenda kiri: lebar, slot pendidikan, seksi lipat */
+.lg {
+  width: 300px;
+  overflow-y: auto;
+}
+.lg-body {
+  overflow: visible;
+}
+.lg-slot:empty {
+  display: none;
+}
+.lg-slot {
+  border-bottom: 1px solid var(--line);
+}
+.lg-sec-h {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-mute);
+  font: inherit;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  text-align: left;
+  cursor: pointer;
+}
+.lg-sec-h small {
+  margin-left: auto;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.lg-sec-h i {
+  width: 6px;
+  height: 6px;
+  margin-left: 6px;
+  border-right: 1.5px solid var(--ink-mute);
+  border-bottom: 1.5px solid var(--ink-mute);
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform 0.15s;
+}
+.lg-sec.folded .lg-sec-h i {
+  transform: rotate(-45deg);
+}
+.lg-sec-h:hover {
+  color: var(--ink);
+}
