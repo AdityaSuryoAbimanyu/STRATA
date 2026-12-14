@@ -11,7 +11,7 @@ import { CATEGORIES, categoryOf } from "../lib/layerCatalog.js";
 import { formatBytes, GEOMETRY_LABEL } from "../lib/spatialData.js";
 import { STUDY_AREA } from "../config/appConfig.js";
 import { InsightList, Icon, ICONS } from "./MiniCharts.jsx";
-import MiniMap from "./MiniMap.jsx";
+import MiniMap from "./Minimap.jsx";
 import "./quicklook.css";
 
 const nf = (n) => n.toLocaleString("id-ID");
